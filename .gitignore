@@ -1,0 +1,51 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Java build
+/target/
+/build/
+/out/
+/bin/
+*.class
+
+# Maven
+/.mvn/
+/logs/
+
+# Gradle
+.gradle/
+
+# Runtime files
+*.log
+*.tmp
+*.swp
+
+# Database / local properties (may contain credentials)
+db.properties
+.env
+*.sqlite
+*.db
+
+# Mac specific
+.DS_Store
+
+# JetBrains
+.idea/
+
+# Misc
+coverage/
+reports/
+
+# Package artifacts
+*.jar
+*.war
+*.ear
+

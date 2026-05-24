@@ -1,0 +1,26 @@
+// Transaction.java
+/*
+ (provided code)
+ Transaction is just a dumb struct to hold
+ one transaction. Supports toString.
+*/
+public class Transaction {
+
+	/**
+	 * I have turned variables into constants, because this class
+	 * must be immutable so multithreading does not corrupt it
+ 	 */
+	public final int from;
+	public final int to;
+	public final int amount;
+	
+   	public Transaction(int from, int to, int amount) {
+		this.from = from;
+		this.to = to;
+		this.amount = amount;
+	}
+
+	public String toString() {
+		return("from:" + from + " to:" + to + " amt:" + amount);
+	}
+}
